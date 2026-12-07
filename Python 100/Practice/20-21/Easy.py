@@ -88,7 +88,6 @@
 
 
 
-
 # Create a function calculator(a, b, operation) that performs addition, subtraction, multiplication or division depending on the operation passed.
 def calculator(a, b, operation):
     if operation == "add":
