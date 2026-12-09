@@ -66,7 +66,6 @@
 # print(sum_numbers(10, 20, 30, 40, 50))
 
 
-
 # Create a function display_info(**kwargs) that accepts any number of keyword arguments and displays them.
 # def display_info(**kwargs):
 #     for key, value in kwargs.items():
