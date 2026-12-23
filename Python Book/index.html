@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>100 Days of Python — Year-End Mastery & Interview Handbook</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Toggle Menu">&#9776;</button>
+      <span class="logo">Py100</span>
+      <div>
+        <h1>100 Days of Python Handbook</h1>
+        <p class="subtitle">Dec 23 – Dec 31, 2026 Sprint · Docs · Company Interviews · Coding Q&amp;A</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <div class="search-wrap">
+        <input id="search-input" type="search" placeholder="Search topics, companies, or coding Qs..." aria-label="Search handbook" />
+      </div>
+      <a href="Python_100_Days_Handbook.pdf" class="btn btn-outline" download>Download PDF</a>
+      <button id="print-btn" class="btn btn-outline" title="Print or Save as PDF">Print</button>
+      <select id="theme-select" class="theme-select" aria-label="Select Color Theme" title="Choose Theme">
+        <option value="dark">Midnight Slate</option>
+        <option value="light">Clean Light</option>
+        <option value="tokyo">Tokyo Night</option>
+        <option value="emerald">Emerald Pro</option>
+      </select>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar">
+      <div class="progress-card">
+        <div class="progress-header">
+          <span>Sprint Progress</span>
+          <strong id="progress-pct">0%</strong>
+        </div>
+        <div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
+        <small id="progress-count">0 / 0 topics completed</small>
+      </div>
+
+      <nav id="nav-list" class="nav-list">
+        <button class="nav-item active" data-view="roadmap">9-Day Study Roadmap</button>
+        <div class="nav-group-label">Course Modules (Days 1–100)</div>
+        <div id="module-nav"></div>
+        <div class="nav-group-label">Interview &amp; Practice</div>
+        <button class="nav-item" data-view="interviews">Company Interview Bank</button>
+        <button class="nav-item" data-view="coding">Coding Arena (Beg → Hard)</button>
+        <button class="nav-item" data-view="cheatsheet">GFG &amp; CWH Quick Reference</button>
+      </nav>
+    </aside>
+
+    <main id="main-content" class="main-content"></main>
+  </div>
+
+  <script src="data_modules.js"></script>
+  <script src="data_links.js"></script>
+  <script src="data_interviews.js"></script>
+  <script src="data_coding_1.js"></script>
+  <script src="data_coding_2.js"></script>
+  <script src="data_coding_3.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+

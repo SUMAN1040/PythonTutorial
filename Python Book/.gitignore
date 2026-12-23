@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+_handbook_tmp.ps
+.DS_Store
+
