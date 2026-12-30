@@ -15,9 +15,7 @@
 
 '''
 *numbers is a variable-length positional argument (commonly called *args). It collects any number of positional arguments passed to average1 into a tuple—in this case, (4, 5).
-
 print(type(numbers)) will output: <class 'tuple'>
-
 print(sum/len(numbers)) will output: 4.5 (a float).
 '''
 def average1(*numbers):
