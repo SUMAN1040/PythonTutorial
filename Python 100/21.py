@@ -30,7 +30,6 @@ avg = average1(4, 5, 6, 7, 8, 9, 10)
 print(avg)
 
 
-
 '''
 **name is a variable-length keyword argument (commonly called **kwargs). It collects any number of key=value arguments into a dict—in this case, {'fname': 'Suman', 'mname': 'Kumar', 'lname': 'Dey'}.
 '''
